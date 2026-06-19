@@ -1,0 +1,425 @@
+*{
+  margin: 0;
+  padding: 0;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  box-sizing: border-box;
+}
+
+/* header styling */
+header {
+  backdrop-filter: blur(40px);
+  position: fixed;
+  display: grid;
+  grid-template-rows: 1fr 1fr 1fr;
+  top: 0;
+  width: 100%;
+  padding: 20px 100px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  z-index: 999;
+}
+.logo img {
+  max-width: 100px;
+  margin-right: 100px;
+}
+
+.nav-links {
+  display: flex;
+  gap: 20px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  text-transform: capitalize;
+  color: white;
+  margin-left: 15px;
+  transition: color 0.3s ease;
+}
+
+.nav-links a:hover {
+  color: greenyellow;
+}
+
+.nav-links .link-a {
+  color: greenyellow;
+}
+.nav-icons{
+  margin-left: 500px;
+}
+
+.nav-icons i {
+  color: #fff;
+  margin-left: 15px;
+  cursor: pointer;
+}
+
+/* Hamburger menu styling */
+
+.ham i {
+  color: white;
+  display: none;
+  cursor: pointer;
+}
+
+/* Mobile menu styling */
+.mobile-menu {
+  display: none;
+  position: absolute;
+  top: 100%;
+ right: 0;
+
+  background: #111;
+  flex-direction: column;
+  padding: 15px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
+}
+
+.mobile-menu.show {
+  display: flex;
+}
+
+.mobile-menu a {
+  color: white;
+  text-decoration: none;
+  padding: 10px 0;
+  border-bottom: 1px solid #333;
+  transition: color 0.3s ease;
+}
+
+.mobile-menu a:hover {
+  color: greenyellow;
+}
+
+.mobile-menu .link-a {
+  color: greenyellow;
+}
+
+/* responsive styling */
+@media screen and (max-width: 768px) {
+  .nav-links {
+    display: none;
+  }
+
+  .ham {
+    display: flex;
+  }
+  .ham i {
+    color: white;
+    display: flex;
+  }
+
+  .nav-icons {
+    display: none;
+    gap: 15px;
+  }
+
+  header {
+    padding: 15px 20px;
+  }
+}
+
+@media screen and (max-width: 412px) {
+  .mobile-menu {
+    padding: 15px;
+  }
+  .ham i {
+    color: white;
+    display: flex;
+  }
+
+
+  .nav-icons i {
+    margin-left: 10px;
+    font-size: 14px;
+    display: none;
+  }
+
+  header {
+    padding: 12px 15px;
+  }
+}
+.hero-section {
+  background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)),
+    url("./images/pattern.jpg");
+  background-size: cover;
+  background-position: center;
+  height: 100vh;
+
+}
+
+
+
+/* hero content */
+.hero-container{
+  display: grid;
+
+  grid-template-columns: 2fr 1fr;
+}
+
+.right-content img {
+  flex: 1;
+
+}
+
+.left-content {
+  padding: 160px 140px;
+  align-items: center;
+}
+
+.left-content h1 {
+  font-size: 4rem;
+  color: white;
+  font-weight: 700;
+  margin-top: 100px;
+  font-family: serif;
+}
+
+.left-content p {
+  font-size: 1.5rem;
+  color: grey;
+  font-weight: 500;
+  margin-top: 40px;
+}
+
+.line {
+  width: 100px;
+  height: 1px;
+  background-color: aquamarine;
+}
+
+.hero-btn {
+  padding: 15px 40px;
+  background-color: green;
+  color: white;
+  font-size: 1rem;
+  border-radius: 5px;
+  text-transform: capitalize;
+  margin-top: 40px;
+  margin-left: 160px;
+  border: none;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.hero-btn:hover {
+  background-color: darkgreen;
+}
+
+/* Tablet */
+@media screen and (max-width: 1024px) {
+  .left-content {
+    padding: 120px 80px;
+  }
+
+  .left-content h1 {
+    font-size: 3rem;
+    margin-top: 80px;
+  }
+
+  .left-content p {
+    font-size: 1.3rem;
+    margin-top: 30px;
+  }
+
+  .hero-btn {
+    margin-left: 100px;
+    padding: 14px 35px;
+  }
+}
+
+/* Mobile */
+@media screen and (max-width: 768px) {
+  .hero-container {
+    flex-direction: column;
+  }
+
+  .right-content {
+    display: none;
+  }
+
+  .left-content {
+    padding: 100px 40px;
+    text-align: center;
+  }
+
+  .left-content h1 {
+    font-size: 2.5rem;
+    margin-top: 60px;
+  }
+
+  .left-content p {
+    font-size: 1.1rem;
+  }
+
+  .line {
+    margin: 0 auto;
+  }
+
+  .hero-btn {
+    margin-left: 0;
+    padding: 12px 30px;
+  }
+}
+
+/* Small Mobile */
+@media screen and (max-width: 480px) {
+  .left-content {
+    padding: 80px 20px;
+  }
+  .left-content{
+    align-items: center;
+    margin-top: 100px;
+
+  }
+
+  .left-content h1 {
+    font-size: 2rem;
+    margin-top: 40px;
+  }
+
+  .left-content p {
+    font-size: 1rem;
+    margin-top: 25px;
+  }
+
+  .hero-btn {
+    padding: 10px 25px;
+    font-size: 0.9rem;
+  }
+}
+
+/* section one highlights */
+.section-1 {
+  padding: 100px 100px;
+  text-align: center;
+  background-color: #fafafa;
+}
+
+.section-1 > div:first-child h1 {
+  font-size: 2.5rem;
+  font-family: serif;
+  color: #1a1a1a;
+  max-width: 800px;
+  margin: 0 auto 20px;
+}
+
+.section-1 > div:first-child p {
+  font-size: 1.1rem;
+  color: grey;
+  max-width: 700px;
+  margin: 0 auto 60px;
+  line-height: 1.6;
+}
+
+.section-1 > div:last-child {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 40px;
+  text-align: left;
+}
+
+.section-1 > div:last-child > div {
+  background: #fff;
+  padding: 40px 30px;
+  border-radius: 10px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.06);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.section-1 > div:last-child > div:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+}
+
+.section-1 h1 {
+  text-transform: capitalize;
+  font-size: 1.5rem;
+  color: green;
+  margin-bottom: 15px;
+  font-family: serif;
+}
+
+.section-1 p {
+  font-size: 1rem;
+  color: grey;
+  line-height: 1.6;
+}
+
+/* Tablet */
+@media screen and (max-width: 1024px) {
+  .section-1 {
+    padding: 80px 50px;
+  }
+
+  .section-1 > div:last-child {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* Mobile */
+@media screen and (max-width: 768px) {
+  .section-1 {
+    padding: 60px 30px;
+  }
+
+  .section-1 > div:first-child h1 {
+    font-size: 1.9rem;
+  }
+
+  .section-1 > div:first-child p {
+    font-size: 1rem;
+    margin-bottom: 40px;
+  }
+
+  .section-1 > div:last-child {
+    grid-template-columns: 1fr;
+    gap: 25px;
+  }
+}
+
+/* Small mobile */
+@media screen and (max-width: 480px) {
+  .section-1 {
+    padding: 50px 20px;
+  }
+
+  .section-1 > div:last-child > div {
+    padding: 30px 20px;
+  }
+}
+
+
+footer {
+  background-color: #111;
+  color: #ccc;
+  padding: 60px 100px 30px;
+  text-align: center;
+}
+
+footer .footer-icons {
+  margin-bottom: 20px;
+}
+
+footer .footer-icons i {
+  color: white;
+  margin: 0 12px;
+  font-size: 1.2rem;
+  cursor: pointer;
+  transition: color 0.3s ease;
+}
+
+footer .footer-icons i:hover {
+  color: greenyellow;
+}
+
+footer p {
+  font-size: 0.9rem;
+  color: #888;
+}
+
+@media screen and (max-width: 768px) {
+  footer {
+    padding: 50px 30px 25px;
+  }
+}
